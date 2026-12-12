@@ -15,12 +15,12 @@ Entry for make.fun's "Boost make.fun's newest posts on X" bounty (round of
   3. https://x.com/makefunai/status/2130578511681470745 — Solo
   4. https://x.com/makefunai/status/2130763620006973748 — farming game bounty call (thread post under the Shelf-Made Tycoon post)
 
-`POSTS.json` lists our 4 quote-post URLs (filled in after posting):
+`POSTS.json` lists our 4 quote-post URLs:
 
-1. https://x.com/anhaonb66/status/1000000000000000001
-2. https://x.com/anhaonb66/status/1000000000000000002
-3. https://x.com/anhaonb66/status/1000000000000000003
-4. https://x.com/anhaonb66/status/1000000000000000004
+1. https://x.com/anhaonb66/status/2131639232846344331
+2. https://x.com/anhaonb66/status/2131640101079801871
+3. https://x.com/anhaonb66/status/2131641070136250461
+4. https://x.com/anhaonb66/status/2131641796463620524
 
 `main.ts` (Node 22, standard library only) validates POSTS.json — 1–4
 x.com/twitter.com status URLs, all by @anhaonb66, distinct ids — and writes a
